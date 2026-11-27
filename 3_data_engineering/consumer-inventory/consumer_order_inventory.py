@@ -19,10 +19,10 @@
 #   The received_at timestamp recorded in PostgreSQL reflects the moment
 #   this service consumed the Kafka message — expressed in Lagos local time.
 #
-#   TEACHING POINT — This received_at value (Lagos WAT) is what Debezium
+#   This received_at value (Lagos WAT) is what Debezium
 #   captures and forwards to the Transformer. The Transformer then converts
 #   it to Nairobi time (EAT = UTC+3), producing a timestamp that appears
-#   2 hours later. Students should verify this by querying both databases.
+#   2 hours later. Verify this by querying both databases.
 # -----------------------------------------------------------------------------
 
 import os
